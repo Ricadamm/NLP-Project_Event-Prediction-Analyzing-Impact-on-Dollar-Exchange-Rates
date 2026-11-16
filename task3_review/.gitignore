@@ -1,0 +1,7 @@
+# Local-only artifacts of the Task 3 review folder
+.venv/
+cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/splits/

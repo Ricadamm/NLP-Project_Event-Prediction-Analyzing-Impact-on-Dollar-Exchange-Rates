@@ -1,0 +1,455 @@
+{
+  "n_topics": 6,
+  "params": {
+    "n_topics": 6,
+    "min_df": 5,
+    "max_df": 0.5,
+    "max_features": 5000,
+    "max_iter": 50,
+    "random_state": 42
+  },
+  "vocabulary_size_final": 2306,
+  "vocabulary_size_tune": 1828,
+  "n_fit_headlines_final": 9090,
+  "n_fit_headlines_tune": 6706,
+  "topic_names_post_hoc": {
+    "0": "Russia-Ukraine war & sanctions",
+    "1": "Daily market wrap (stocks, inflation, oil)",
+    "2": "Stock commentary & tariff trades",
+    "3": "Central-bank rate policy",
+    "4": "Trump tariffs & trade war (mixed)",
+    "5": "Treasury yields & macro data"
+  },
+  "final_fit_topics": {
+    "0": {
+      "top_words": [
+        [
+          "ukraine",
+          0.0713041978162466
+        ],
+        [
+          "russia",
+          0.0600734427342985
+        ],
+        [
+          "war",
+          0.053602313887592505
+        ],
+        [
+          "says",
+          0.03743234764066057
+        ],
+        [
+          "russian",
+          0.024265296176885314
+        ],
+        [
+          "putin",
+          0.02019625709848043
+        ],
+        [
+          "sanctions",
+          0.019219567681011615
+        ],
+        [
+          "military",
+          0.0163480785897509
+        ],
+        [
+          "biden",
+          0.016163180048989572
+        ],
+        [
+          "nato",
+          0.011976694235958997
+        ]
+      ],
+      "representative_headlines": [
+        [
+          "Russia-Ukraine war updates: Zaporizhzhia nuclear plant struck by drones; Zelenskyy calls for more support amid Kharkiv bombardment",
+          0.947868652066982
+        ],
+        [
+          "Biden urges Congress to pass his $33 billion aid package; Israel reportedly plans to increase military aid to Ukraine",
+          0.9443193068796575
+        ],
+        [
+          "Ukraine war updates: Moscow amassing 100,000 troops for possible summer offensive, Kyiv says; Ukraine's energy grid hit",
+          0.9442828545027327
+        ]
+      ],
+      "share_of_headlines_dominant": 0.15504228425934347
+    },
+    "1": {
+      "top_words": [
+        [
+          "markets",
+          0.03951826896046384
+        ],
+        [
+          "inflation",
+          0.03855658040409264
+        ],
+        [
+          "oil",
+          0.03620402557236275
+        ],
+        [
+          "stocks",
+          0.028902495920976976
+        ],
+        [
+          "european",
+          0.024924449767018644
+        ],
+        [
+          "close",
+          0.022667012854218283
+        ],
+        [
+          "asia",
+          0.019147356366208627
+        ],
+        [
+          "lower",
+          0.01826069333705076
+        ],
+        [
+          "higher",
+          0.017432574889960133
+        ],
+        [
+          "gas",
+          0.014273861639670395
+        ]
+      ],
+      "representative_headlines": [
+        [
+          "Dow closes nearly 500 points higher on cooler inflation data, but index posts third straight losing week: Live updates",
+          0.9477992128679487
+        ],
+        [
+          "Dow closes more than 100 points lower, snaps 3-day win streak after hot inflation report: Live updates",
+          0.9403156723640873
+        ],
+        [
+          "Stocks rise a fourth day on soft inflation data, S&P 500 and Nasdaq close at highest levels in 2023: Live updates",
+          0.9403129655577557
+        ]
+      ],
+      "share_of_headlines_dominant": 0.1345821587705738
+    },
+    "2": {
+      "top_words": [
+        [
+          "says",
+          0.04266596999902699
+        ],
+        [
+          "tariff",
+          0.040681785867071565
+        ],
+        [
+          "stocks",
+          0.03389386955526958
+        ],
+        [
+          "inflation",
+          0.0263281871158191
+        ],
+        [
+          "market",
+          0.02486266737159045
+        ],
+        [
+          "stock",
+          0.02295229518159796
+        ],
+        [
+          "cramer",
+          0.020576150140373273
+        ],
+        [
+          "tariffs",
+          0.018415076312507227
+        ],
+        [
+          "trump",
+          0.014971785746607331
+        ],
+        [
+          "jim",
+          0.013034421278296522
+        ]
+      ],
+      "representative_headlines": [
+        [
+          "5 things to know before the Thursday open: Chip tariffs | Cook's White House visit | Wall Street's fashionista",
+          0.9356652755906166
+        ],
+        [
+          "Goldman says the rally in steel stocks on Trump's tariffs can continue, gives 3 names to buy",
+          0.9302793704185616
+        ],
+        [
+          "Jim Cramer looks at 7 portfolio stock winners in Monday's China tariff-pause rally",
+          0.9302010003809144
+        ]
+      ],
+      "share_of_headlines_dominant": 0.11157588433209056
+    },
+    "3": {
+      "top_words": [
+        [
+          "fed",
+          0.07610658766295078
+        ],
+        [
+          "rate",
+          0.053757508994859746
+        ],
+        [
+          "inflation",
+          0.04493114735631239
+        ],
+        [
+          "says",
+          0.031362577718517685
+        ],
+        [
+          "rates",
+          0.031273949164814005
+        ],
+        [
+          "bank",
+          0.02487605767611362
+        ],
+        [
+          "hike",
+          0.018769118342027987
+        ],
+        [
+          "cut",
+          0.017546681769053482
+        ],
+        [
+          "powell",
+          0.01673357561739656
+        ],
+        [
+          "hikes",
+          0.016733476504022477
+        ]
+      ],
+      "representative_headlines": [
+        [
+          "European Central Bank raises rates by a quarter percentage point, says inflation set to remain \u2018too high for too long\u2019",
+          0.9441331534086354
+        ],
+        [
+          "Atlanta Fed President Bostic expects job losses but says there\u2019s a really good chance to get to 2% inflation without killing the economy",
+          0.9436823445364133
+        ],
+        [
+          "Fed rate hikes won't bring down inflation as long as government spending stays high, paper says",
+          0.9399484857915509
+        ]
+      ],
+      "share_of_headlines_dominant": 0.16968264072019643
+    },
+    "4": {
+      "top_words": [
+        [
+          "trump",
+          0.07709341321453239
+        ],
+        [
+          "tariffs",
+          0.07215731212237098
+        ],
+        [
+          "tariff",
+          0.02537620538743711
+        ],
+        [
+          "says",
+          0.024448905634794377
+        ],
+        [
+          "trade",
+          0.02038051654669414
+        ],
+        [
+          "china",
+          0.020161994207121156
+        ],
+        [
+          "war",
+          0.018647100801684947
+        ],
+        [
+          "new",
+          0.009283351696279312
+        ],
+        [
+          "say",
+          0.007395617153558391
+        ],
+        [
+          "prices",
+          0.0072382486973483215
+        ]
+      ],
+      "representative_headlines": [
+        [
+          "Trump's trade war led Amazon's low-cost Asian rivals Temu, Shein into retreat, but it may be temporary",
+          0.9402961982898658
+        ],
+        [
+          "Trump tariffs pose a greater threat to South Korea\u2019s economy than domestic political chaos, BOK official suggests",
+          0.9402477367047578
+        ],
+        [
+          "Iran-backed Hezbollah joining Israel-Hamas conflict would be a 'game changer,' Middle East expert says",
+          0.9398989430659683
+        ]
+      ],
+      "share_of_headlines_dominant": 0.23433663726470855
+    },
+    "5": {
+      "top_words": [
+        [
+          "inflation",
+          0.11255495203991185
+        ],
+        [
+          "treasury",
+          0.03248265538634516
+        ],
+        [
+          "year",
+          0.02711216516777576
+        ],
+        [
+          "fed",
+          0.019866066684531433
+        ],
+        [
+          "investors",
+          0.019495065081656885
+        ],
+        [
+          "yields",
+          0.018677255034720737
+        ],
+        [
+          "data",
+          0.017879371703452433
+        ],
+        [
+          "expected",
+          0.015775418893147694
+        ],
+        [
+          "report",
+          0.015504180022093186
+        ],
+        [
+          "yield",
+          0.014399518999530037
+        ]
+      ],
+      "representative_headlines": [
+        [
+          "10-year Treasury yields are little changed as traders await Fed speaker comments, key economic data",
+          0.9403307399419896
+        ],
+        [
+          "Wall Street heads into the new week on edge as labor market cracks emerge; traders brace for inflation data",
+          0.9402285119285352
+        ],
+        [
+          "10-year Treasury yield dips to one-month low as investors digest Fed rate decision, policy guidance",
+          0.9400259815085932
+        ]
+      ],
+      "share_of_headlines_dominant": 0.19478039465308722
+    }
+  },
+  "tuning_fit_topics_top_words": {
+    "0": [
+      "inflation",
+      "treasury",
+      "investors",
+      "data",
+      "year",
+      "markets",
+      "stocks",
+      "yields",
+      "expected",
+      "report"
+    ],
+    "1": [
+      "rate",
+      "fed",
+      "inflation",
+      "rates",
+      "bank",
+      "hike",
+      "hikes",
+      "central",
+      "says",
+      "cut"
+    ],
+    "2": [
+      "israel",
+      "federal",
+      "reserve",
+      "war",
+      "says",
+      "hamas",
+      "powell",
+      "chair",
+      "gaza",
+      "iran"
+    ],
+    "3": [
+      "oil",
+      "trump",
+      "tariffs",
+      "prices",
+      "says",
+      "gas",
+      "opec",
+      "tariff",
+      "crude",
+      "china"
+    ],
+    "4": [
+      "inflation",
+      "says",
+      "fed",
+      "market",
+      "cramer",
+      "stocks",
+      "stock",
+      "jim",
+      "high",
+      "americans"
+    ],
+    "5": [
+      "ukraine",
+      "russia",
+      "war",
+      "says",
+      "russian",
+      "putin",
+      "sanctions",
+      "military",
+      "nato",
+      "biden"
+    ]
+  },
+  "mean_headline_topic_entropy_nats": 0.9110192101799985,
+  "max_possible_entropy_nats": 1.791759469228055
+}

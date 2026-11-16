@@ -1,0 +1,175 @@
+{
+  "advanced_model": "C1",
+  "counts": {
+    "A_wrong_advanced_right": 22,
+    "A_right_advanced_wrong": 26,
+    "both_right": 71,
+    "both_wrong": 59
+  },
+  "A_wrong_advanced_right": [
+    {
+      "date": "2026-03-04",
+      "y_true": 0,
+      "next_return_pct": -0.1478,
+      "A_proba_up": 0.506,
+      "C1_proba_up": 0.39,
+      "n_headlines": 24,
+      "dominant_topic": "T1 Daily market wrap (stocks, inflation, oil)",
+      "ret_lag_0": 0.243,
+      "momentum_5": 0.117,
+      "volatility_20": 0.248,
+      "ma_distance_20": 0.0046,
+      "headlines": [
+        "What's next for global markets as oil surges and stocks plunge on Middle East conflict",
+        "Dow closes more than 200 points higher, S&P 500 rises as traders look past Iran war: Live updates",
+        "South Korea's Kospi sinks over 12% to clock its worst day as Iran conflict fuels risk-off sentiment"
+      ]
+    },
+    {
+      "date": "2026-03-09",
+      "y_true": 0,
+      "next_return_pct": -0.5597,
+      "A_proba_up": 0.582,
+      "C1_proba_up": 0.451,
+      "n_headlines": 32,
+      "dominant_topic": "T4 Trump tariffs & trade war (mixed)",
+      "ret_lag_0": 0.325,
+      "momentum_5": 0.149,
+      "volatility_20": 0.252,
+      "ma_distance_20": 0.0071,
+      "headlines": [
+        "Trump says no deal with Iran to end war without 'unconditional surrender'",
+        "Here's how the U.S.-Iran war is already hitting consumers' pocketbooks",
+        "Maersk, a bellwether for global trade, suspends two key shipping services due to Iran war"
+      ]
+    },
+    {
+      "date": "2025-12-24",
+      "y_true": 1,
+      "next_return_pct": 0.1252,
+      "A_proba_up": 0.471,
+      "C1_proba_up": 0.546,
+      "n_headlines": 4,
+      "dominant_topic": "T5 Treasury yields & macro data",
+      "ret_lag_0": -0.137,
+      "momentum_5": 0.083,
+      "volatility_20": 0.124,
+      "ma_distance_20": 0.0047,
+      "headlines": [
+        "Here's how AI could influence the Fed's economic outlook",
+        "Why an analyst sees Meta shares getting back to record highs \u2013 plus, another tariff reprieve",
+        "U.S. pushes additional tariffs on Chinese chips to June 2027"
+      ]
+    },
+    {
+      "date": "2026-04-20",
+      "y_true": 0,
+      "next_return_pct": -0.198,
+      "A_proba_up": 0.533,
+      "C1_proba_up": 0.457,
+      "n_headlines": 14,
+      "dominant_topic": "T4 Trump tariffs & trade war (mixed)",
+      "ret_lag_0": -0.076,
+      "momentum_5": 0.063,
+      "volatility_20": 0.233,
+      "ma_distance_20": 0.0074,
+      "headlines": [
+        "U.S. tech companies ramp up government lobbying amid Iran war uncertainty",
+        "European stocks slide as Gulf tanker attacks threaten fragile ceasefire",
+        "Banks weathered the storm of the Iran war. How did they do it and can they keep doing it?"
+      ]
+    }
+  ],
+  "A_right_advanced_wrong": [
+    {
+      "date": "2026-03-05",
+      "y_true": 1,
+      "next_return_pct": 0.1954,
+      "A_proba_up": 0.508,
+      "C1_proba_up": 0.38,
+      "n_headlines": 18,
+      "dominant_topic": "T1 Daily market wrap (stocks, inflation, oil)",
+      "ret_lag_0": -0.148,
+      "momentum_5": 0.152,
+      "volatility_20": 0.248,
+      "ma_distance_20": 0.0028,
+      "headlines": [
+        "European stocks close lower as Iran war continues to dominate sentiment",
+        "Dow tumbles nearly 800 points as surging oil prices raise fears about the economic toll of Iran conflict: Live updates",
+        "UAE stocks sell off as markets reopen from two-day closure after Iranian strikes"
+      ]
+    },
+    {
+      "date": "2026-05-04",
+      "y_true": 1,
+      "next_return_pct": 0.3282,
+      "A_proba_up": 0.525,
+      "C1_proba_up": 0.415,
+      "n_headlines": 26,
+      "dominant_topic": "T4 Trump tariffs & trade war (mixed)",
+      "ret_lag_0": -0.058,
+      "momentum_5": 0.104,
+      "volatility_20": 0.285,
+      "ma_distance_20": 0.0107,
+      "headlines": [
+        "Trump says he's raising EU auto tariffs to 25%",
+        "Japan risks Trump\u2019s ire as Iran war fallout sparks currency intervention",
+        "Trump admin. faces critical 60-day Iran war deadline, but floats ceasefire loophole"
+      ]
+    },
+    {
+      "date": "2026-04-01",
+      "y_true": 1,
+      "next_return_pct": 0.0765,
+      "A_proba_up": 0.507,
+      "C1_proba_up": 0.424,
+      "n_headlines": 22,
+      "dominant_topic": "T4 Trump tariffs & trade war (mixed)",
+      "ret_lag_0": 0.018,
+      "momentum_5": 0.115,
+      "volatility_20": 0.265,
+      "ma_distance_20": 0.0053,
+      "headlines": [
+        "Autonomous ship startup Saronic raises $1.75 billion in race to modernize U.S. military",
+        "CNBC Daily Open: Get ready for Trump's Iran war update",
+        "Big Japanese companies are feeling optimistic despite the Iran war \u2014 but it might not last"
+      ]
+    },
+    {
+      "date": "2026-04-02",
+      "y_true": 1,
+      "next_return_pct": 0.1293,
+      "A_proba_up": 0.529,
+      "C1_proba_up": 0.43,
+      "n_headlines": 16,
+      "dominant_topic": "T4 Trump tariffs & trade war (mixed)",
+      "ret_lag_0": 0.076,
+      "momentum_5": 0.132,
+      "volatility_20": 0.249,
+      "ma_distance_20": 0.0053,
+      "headlines": [
+        "CNBC Daily Open: Trump threatens to put Iran in 'stone ages,' dampening ceasefire hopes",
+        "Iran's war propaganda homes in on Trump with Lego memes",
+        "Iran threatens Nvidia, Apple and other tech giants with attacks"
+      ]
+    }
+  ],
+  "pairwise_counts_vs_A": {
+    "B": {
+      "A_wrong_v_right": 25,
+      "A_right_v_wrong": 33
+    },
+    "C1": {
+      "A_wrong_v_right": 22,
+      "A_right_v_wrong": 26
+    },
+    "C2": {
+      "A_wrong_v_right": 20,
+      "A_right_v_wrong": 15
+    },
+    "C3": {
+      "A_wrong_v_right": 19,
+      "A_right_v_wrong": 19
+    }
+  }
+}

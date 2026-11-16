@@ -1,0 +1,12 @@
+# Task 3 additions on top of the repository's requirements.txt (do not replace it).
+# Tested: Python 3.9.6 (macOS arm64), torch 2.8.0, transformers 4.49.0,
+# scikit-learn 1.6.1, pandas 2.3.3, numpy 2.0.2.
+-r ../requirements.txt
+torch>=2.2
+transformers>=4.40,<4.50
+joblib>=1.3
+# notebook / tests
+pytest>=8
+nbformat>=5.9
+nbconvert>=7
+ipykernel>=6

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+    <style>
+      .box{fill:#fff;stroke:#444;stroke-width:1.2;rx:6}
+      .txt{fill:#222}
+      .hd{font-weight:bold}
+      .ln{stroke:#444;stroke-width:1.3;fill:none;marker-end:url(#arr)}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1000" height="420" fill="#ffffff"/>
+  <!-- branch backgrounds -->
+  <rect x="10" y="10" width="560" height="250" rx="10" fill="#ebf4ff" stroke="#90cdf4"/>
+  <text x="20" y="30" class="txt hd">Text branch — CNBC headlines aligned by Task 1 effective_trade_date</text>
+  <rect x="10" y="275" width="560" height="135" rx="10" fill="#f0fff4" stroke="#9ae6b4"/>
+  <text x="20" y="295" class="txt hd">Financial branch — Bank Indonesia JISDOR</text>
+
+  <!-- text branch -->
+  <rect class="box" x="20" y="105" width="120" height="60"/>
+  <text x="80" y="128" text-anchor="middle" class="txt hd">10,997 headlines</text>
+  <text x="80" y="146" text-anchor="middle" class="txt">normalized_title</text>
+
+  <rect class="box" x="170" y="45" width="185" height="70"/>
+  <text x="262" y="66" text-anchor="middle" class="txt hd">CountVectorizer + LDA</text>
+  <text x="262" y="84" text-anchor="middle" class="txt">K = 6 topics</text>
+  <text x="262" y="102" text-anchor="middle" class="txt">fit on fit-window headlines</text>
+
+  <rect class="box" x="170" y="155" width="185" height="80"/>
+  <text x="262" y="176" text-anchor="middle" class="txt hd">FinBERT (frozen)</text>
+  <text x="262" y="194" text-anchor="middle" class="txt">ProsusAI/finbert, max_len 64</text>
+  <text x="262" y="212" text-anchor="middle" class="txt">masked mean pooling → 768-d</text>
+
+  <rect class="box" x="385" y="45" width="175" height="70"/>
+  <text x="472" y="66" text-anchor="middle" class="txt hd">Daily mean topic shares</text>
+  <text x="472" y="84" text-anchor="middle" class="txt">6 features</text>
+  <text x="472" y="102" text-anchor="middle" class="txt">no-news day → 1/K</text>
+
+  <rect class="box" x="385" y="155" width="175" height="80"/>
+  <text x="472" y="176" text-anchor="middle" class="txt hd">Daily mean embedding</text>
+  <text x="472" y="194" text-anchor="middle" class="txt">PCA(16), fit on fit window</text>
+  <text x="472" y="212" text-anchor="middle" class="txt">no-news day → 0</text>
+
+  <path class="ln" d="M140,125 L170,85"/>
+  <path class="ln" d="M140,145 L170,190"/>
+  <path class="ln" d="M355,80 L385,80"/>
+  <path class="ln" d="M355,195 L385,195"/>
+
+  <!-- trailing window -->
+  <rect class="box" x="600" y="100" width="150" height="70" style="stroke-dasharray:4 3"/>
+  <text x="675" y="122" text-anchor="middle" class="txt hd">3-day trailing mean</text>
+  <text x="675" y="140" text-anchor="middle" class="txt">optional, t-2..t only</text>
+  <text x="675" y="158" text-anchor="middle" class="txt">chosen on validation</text>
+  <path class="ln" d="M560,80 L600,120"/>
+  <path class="ln" d="M560,195 L600,150"/>
+
+  <!-- financial -->
+  <rect class="box" x="20" y="315" width="170" height="70"/>
+  <text x="105" y="338" text-anchor="middle" class="txt hd">JISDOR calendar</text>
+  <text x="105" y="356" text-anchor="middle" class="txt">1,202 trading days</text>
+  <text x="105" y="374" text-anchor="middle" class="txt">no synthetic days</text>
+  <rect class="box" x="230" y="315" width="330" height="70"/>
+  <text x="395" y="338" text-anchor="middle" class="txt hd">13 Task 2 price features (known at t)</text>
+  <text x="395" y="356" text-anchor="middle" class="txt">ret_lag_0..4, momentum_5/20, volatility_20,</text>
+  <text x="395" y="374" text-anchor="middle" class="txt">ma_distance_20, weekday dummies</text>
+  <path class="ln" d="M190,350 L230,350"/>
+
+  <!-- fusion -->
+  <rect class="box" x="790" y="150" width="200" height="90" style="fill:#fffaf0;stroke:#dd6b20"/>
+  <text x="890" y="172" text-anchor="middle" class="txt hd">Early fusion</text>
+  <text x="890" y="190" text-anchor="middle" class="txt">X = [X_fin, X_text,</text>
+  <text x="890" y="208" text-anchor="middle" class="txt">log_news_count, has_news]</text>
+  <text x="890" y="226" text-anchor="middle" class="txt">A / B / C1 / C2 / C3</text>
+  <path class="ln" d="M750,140 L790,180"/>
+  <path class="ln" d="M560,350 L770,350 L840,240"/>
+
+  <rect class="box" x="790" y="270" width="200" height="75"/>
+  <text x="890" y="292" text-anchor="middle" class="txt hd">Imputer → Scaler → LogReg</text>
+  <text x="890" y="310" text-anchor="middle" class="txt">Task 2 grid: C × L1/L2 × weight</text>
+  <text x="890" y="328" text-anchor="middle" class="txt">tune val → refit train+val</text>
+  <path class="ln" d="M890,240 L890,270"/>
+
+  <rect class="box" x="790" y="370" width="200" height="40" style="fill:#f7fafc"/>
+  <text x="890" y="394" text-anchor="middle" class="txt hd">P(return at t+1 &gt; 0)</text>
+  <path class="ln" d="M890,345 L890,370"/>
+</svg>
