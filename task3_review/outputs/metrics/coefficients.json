@@ -1,0 +1,369 @@
+{
+  "A": {
+    "top_positive": [
+      {
+        "feature": "momentum_20",
+        "coef": 0.1431317371491662
+      },
+      {
+        "feature": "ret_lag_0",
+        "coef": 0.12579671975422932
+      },
+      {
+        "feature": "ret_lag_3",
+        "coef": 0.09322557463136283
+      },
+      {
+        "feature": "dow_4",
+        "coef": 0.03733702693262151
+      },
+      {
+        "feature": "momentum_5",
+        "coef": 0.023951561812260297
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "ma_distance_20",
+        "coef": -0.25732886034590485
+      },
+      {
+        "feature": "dow_2",
+        "coef": -0.12266042203404709
+      },
+      {
+        "feature": "ret_lag_1",
+        "coef": -0.10188812214973232
+      },
+      {
+        "feature": "dow_3",
+        "coef": -0.09322450935012218
+      },
+      {
+        "feature": "ret_lag_4",
+        "coef": -0.03310156967046323
+      }
+    ],
+    "text_features_ranked": []
+  },
+  "B": {
+    "top_positive": [
+      {
+        "feature": "log_trade_conflict_count",
+        "coef": 0.22942145527669214
+      },
+      {
+        "feature": "log_monetary_geoeconomic_count",
+        "coef": 0.22833596630743802
+      },
+      {
+        "feature": "lm_unc",
+        "coef": 0.1642257360999366
+      },
+      {
+        "feature": "svd_11",
+        "coef": 0.15976499835753225
+      },
+      {
+        "feature": "log_armed_conflict_count",
+        "coef": 0.15800906037006396
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "log_news_count",
+        "coef": -0.37782771245766544
+      },
+      {
+        "feature": "political_instability_lm_neg",
+        "coef": -0.2550038882482993
+      },
+      {
+        "feature": "political_instability_lm_net",
+        "coef": -0.17803161542001072
+      },
+      {
+        "feature": "ma_distance_20",
+        "coef": -0.17494730794672061
+      },
+      {
+        "feature": "svd_2",
+        "coef": -0.15880004703404274
+      }
+    ],
+    "text_features_ranked": [
+      {
+        "feature": "log_news_count",
+        "coef": -0.37782771245766544
+      },
+      {
+        "feature": "svd_11",
+        "coef": 0.15976499835753225
+      },
+      {
+        "feature": "svd_2",
+        "coef": -0.15880004703404274
+      },
+      {
+        "feature": "svd_18",
+        "coef": -0.15266190220353668
+      },
+      {
+        "feature": "svd_19",
+        "coef": 0.12445636581489164
+      },
+      {
+        "feature": "svd_8",
+        "coef": -0.10928503901551379
+      },
+      {
+        "feature": "svd_10",
+        "coef": -0.08409592808812763
+      },
+      {
+        "feature": "svd_17",
+        "coef": -0.08284685030652843
+      }
+    ]
+  },
+  "C1": {
+    "top_positive": [
+      {
+        "feature": "ret_lag_0",
+        "coef": 0.11331241168312005
+      },
+      {
+        "feature": "momentum_20",
+        "coef": 0.10287218568378402
+      },
+      {
+        "feature": "ret_lag_3",
+        "coef": 0.08296852762607025
+      },
+      {
+        "feature": "lda_topic_5_mean",
+        "coef": 0.05913836805402942
+      },
+      {
+        "feature": "lda_topic_0_mean",
+        "coef": 0.046642305497813875
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "ma_distance_20",
+        "coef": -0.1898819035796581
+      },
+      {
+        "feature": "dow_2",
+        "coef": -0.11509942013330692
+      },
+      {
+        "feature": "ret_lag_1",
+        "coef": -0.1102634173910729
+      },
+      {
+        "feature": "dow_3",
+        "coef": -0.08375134968388391
+      },
+      {
+        "feature": "lda_topic_2_mean",
+        "coef": -0.07149025325150433
+      }
+    ],
+    "text_features_ranked": [
+      {
+        "feature": "lda_topic_2_mean",
+        "coef": -0.07149025325150433
+      },
+      {
+        "feature": "lda_topic_5_mean",
+        "coef": 0.05913836805402942
+      },
+      {
+        "feature": "lda_topic_4_mean",
+        "coef": -0.052923599340018015
+      },
+      {
+        "feature": "log_news_count",
+        "coef": -0.04865883247772507
+      },
+      {
+        "feature": "lda_topic_0_mean",
+        "coef": 0.046642305497813875
+      },
+      {
+        "feature": "lda_topic_3_mean",
+        "coef": -0.008352685130355444
+      },
+      {
+        "feature": "lda_topic_1_mean",
+        "coef": -0.0044255779365993285
+      },
+      {
+        "feature": "has_news",
+        "coef": 0.0035461215157196633
+      }
+    ]
+  },
+  "C2": {
+    "top_positive": [
+      {
+        "feature": "finbert_pca_06",
+        "coef": 0.1691052769159313
+      },
+      {
+        "feature": "ret_lag_0",
+        "coef": 0.10347478485329265
+      },
+      {
+        "feature": "momentum_20",
+        "coef": 0.08105160647571484
+      },
+      {
+        "feature": "finbert_pca_03",
+        "coef": 0.08003125783838574
+      },
+      {
+        "feature": "dow_4",
+        "coef": 0.07634642127162553
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "finbert_pca_16",
+        "coef": -0.1851978512400042
+      },
+      {
+        "feature": "finbert_pca_10",
+        "coef": -0.17290364165049205
+      },
+      {
+        "feature": "ma_distance_20",
+        "coef": -0.1611349586152104
+      },
+      {
+        "feature": "ret_lag_1",
+        "coef": -0.12199591792463804
+      },
+      {
+        "feature": "dow_2",
+        "coef": -0.07307296397053603
+      }
+    ],
+    "text_features_ranked": [
+      {
+        "feature": "finbert_pca_16",
+        "coef": -0.1851978512400042
+      },
+      {
+        "feature": "finbert_pca_10",
+        "coef": -0.17290364165049205
+      },
+      {
+        "feature": "finbert_pca_06",
+        "coef": 0.1691052769159313
+      },
+      {
+        "feature": "finbert_pca_03",
+        "coef": 0.08003125783838574
+      },
+      {
+        "feature": "finbert_pca_02",
+        "coef": -0.0683381430034622
+      },
+      {
+        "feature": "finbert_pca_08",
+        "coef": -0.06719443125952324
+      },
+      {
+        "feature": "finbert_pca_09",
+        "coef": 0.06282207526505877
+      },
+      {
+        "feature": "log_news_count",
+        "coef": -0.05994624138965305
+      }
+    ]
+  },
+  "C3": {
+    "top_positive": [
+      {
+        "feature": "lda_topic_5_mean",
+        "coef": 0.19212735096283198
+      },
+      {
+        "feature": "finbert_pca_06",
+        "coef": 0.17046811679112608
+      },
+      {
+        "feature": "momentum_20",
+        "coef": 0.1651511697228115
+      },
+      {
+        "feature": "ret_lag_0",
+        "coef": 0.13425661229204866
+      },
+      {
+        "feature": "finbert_pca_01",
+        "coef": 0.09614680872884811
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "ma_distance_20",
+        "coef": -0.2955972211194786
+      },
+      {
+        "feature": "finbert_pca_02",
+        "coef": -0.23560848128057332
+      },
+      {
+        "feature": "ret_lag_1",
+        "coef": -0.1094798234935927
+      },
+      {
+        "feature": "lda_topic_0_mean",
+        "coef": -0.09930314632427598
+      },
+      {
+        "feature": "dow_2",
+        "coef": -0.08922322244222809
+      }
+    ],
+    "text_features_ranked": [
+      {
+        "feature": "finbert_pca_02",
+        "coef": -0.23560848128057332
+      },
+      {
+        "feature": "lda_topic_5_mean",
+        "coef": 0.19212735096283198
+      },
+      {
+        "feature": "finbert_pca_06",
+        "coef": 0.17046811679112608
+      },
+      {
+        "feature": "lda_topic_0_mean",
+        "coef": -0.09930314632427598
+      },
+      {
+        "feature": "finbert_pca_01",
+        "coef": 0.09614680872884811
+      },
+      {
+        "feature": "finbert_pca_07",
+        "coef": -0.0679477188772876
+      },
+      {
+        "feature": "lda_topic_2_mean",
+        "coef": -0.06592240331797994
+      },
+      {
+        "feature": "log_news_count",
+        "coef": -0.06347105886543736
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "_note": "POST-HOC human readings of the top words/headlines of the final (train+validation) LDA fit. Not ground-truth categories; K=6, seed 42. Re-check if the fit changes.",
+  "0": "Russia-Ukraine war / sanctions / military",
+  "1": "Oil, Middle East and market-close reports",
+  "2": "Trump tariffs and stock-picking commentary",
+  "3": "Fed / central-bank rate policy",
+  "4": "Trump tariffs / China trade",
+  "5": "Inflation data and Treasury yields"
+}

@@ -1,0 +1,18 @@
+{
+  "model": "ProsusAI/finbert",
+  "revision": null,
+  "tokenizer": "BertTokenizer",
+  "max_length": 64,
+  "pooling": "attention-mask-aware mean of last hidden state",
+  "dim": 768,
+  "device": "cpu",
+  "batch_size": 16,
+  "n_texts": 10997,
+  "n_truncated": 0,
+  "pct_truncated": 0.0,
+  "token_len_mean": 19.67045557879422,
+  "token_len_max": 39,
+  "fine_tuned": false,
+  "gradients": "disabled (torch.no_grad, requires_grad=False)",
+  "seed": 42
+}

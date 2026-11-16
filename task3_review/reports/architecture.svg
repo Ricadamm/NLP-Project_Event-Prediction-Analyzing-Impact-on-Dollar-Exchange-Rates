@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="Arial, Helvetica, sans-serif" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker></defs>
+  <rect width="860" height="330" fill="#fff"/>
+  <g fill="#eaf1fb" stroke="#2b6cb0">
+    <rect x="20" y="30" width="150" height="50" rx="6"/><rect x="215" y="10" width="170" height="44" rx="6"/>
+    <rect x="215" y="66" width="170" height="44" rx="6"/><rect x="430" y="10" width="150" height="44" rx="6"/>
+    <rect x="430" y="66" width="150" height="44" rx="6"/>
+  </g>
+  <g fill="#fdf1e6" stroke="#dd6b20"><rect x="20" y="200" width="150" height="50" rx="6"/><rect x="215" y="200" width="170" height="50" rx="6"/></g>
+  <g fill="#e9f7ef" stroke="#2f855a"><rect x="640" y="105" width="200" height="60" rx="6"/><rect x="640" y="205" width="200" height="50" rx="6"/></g>
+  <g fill="#222" text-anchor="middle">
+    <text x="95" y="52">CNBC headlines</text><text x="95" y="70" font-size="11">(effective_trade_date)</text>
+    <text x="300" y="30">LDA (K=6) → topic probs</text><text x="300" y="45" font-size="11">fit on train window</text>
+    <text x="300" y="86">FinBERT (frozen) → 768-d</text><text x="300" y="101" font-size="11">masked mean pooling</text>
+    <text x="505" y="30">daily mean of topics</text><text x="505" y="45" font-size="11">(6 features)</text>
+    <text x="505" y="86">daily mean → PCA(16)</text><text x="505" y="101" font-size="11">fit on train window</text>
+    <text x="95" y="222">JISDOR history</text><text x="95" y="240" font-size="11">(Task 1 calendar)</text>
+    <text x="300" y="222">Price indicators</text><text x="300" y="240" font-size="11">lags, momentum, vol, MA dist, DoW</text>
+    <text x="740" y="130">X = [X_financial , X_text]</text><text x="740" y="148" font-size="11">early fusion (concatenate)</text>
+    <text x="740" y="226">Imputer → Scaler → L2 Logistic Reg.</text><text x="740" y="243" font-size="11">C ∈ {0.01,0.1,1,10} on validation</text>
+    <text x="740" y="285">P(next-day USD/IDR up)</text>
+  </g>
+  <g stroke="#444" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M170,45 L215,32"/><path d="M170,65 L215,88"/><path d="M385,32 L430,32"/><path d="M385,88 L430,88"/>
+    <path d="M580,32 L640,125"/><path d="M580,88 L640,140"/><path d="M170,225 L215,225"/><path d="M385,225 L640,150"/>
+    <path d="M740,165 L740,205"/><path d="M740,255 L740,272"/>
+  </g>
+</svg>

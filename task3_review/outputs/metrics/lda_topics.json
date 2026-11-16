@@ -1,0 +1,200 @@
+{
+  "0": {
+    "top_words": [
+      "ukraine",
+      "russia",
+      "war",
+      "says",
+      "russian",
+      "biden",
+      "putin",
+      "sanctions",
+      "military",
+      "nato"
+    ],
+    "representative_headlines": [
+      {
+        "date": "2024-04-16",
+        "title": "Russia-Ukraine war updates: Zaporizhzhia nuclear plant struck by drones; Zelenskyy calls for more support amid Kharkiv bombardment",
+        "prob": 0.9478511859019589
+      },
+      {
+        "date": "2022-05-09",
+        "title": "Biden urges Congress to pass his $33 billion aid package; Israel reportedly plans to increase military aid to Ukraine",
+        "prob": 0.9443061930001319
+      },
+      {
+        "date": "2023-10-12",
+        "title": "Israel-Hamas war updates: Israel says 2,600 'terrorist targets' struck; Gaza's health services enter 'critical stage'",
+        "prob": 0.9442963618747364
+      }
+    ],
+    "mean_prob_fit_window": 0.1679975395008074,
+    "post_hoc_label": null
+  },
+  "1": {
+    "top_words": [
+      "oil",
+      "european",
+      "close",
+      "stocks",
+      "lower",
+      "markets",
+      "israel",
+      "prices",
+      "live",
+      "gas"
+    ],
+    "representative_headlines": [
+      {
+        "date": "2024-05-31",
+        "title": "Oil alliance OPEC+ could extend production cuts this weekend as focus shifts away from Middle East tensions, sources say",
+        "prob": 0.9476507318267582
+      },
+      {
+        "date": "2023-10-09",
+        "title": "Dow closes nearly 200 points higher, as investors shake off rising oil prices from Israel-Hamas war: Live updates",
+        "prob": 0.947545155737043
+      },
+      {
+        "date": "2023-11-22",
+        "title": "Israel-Hamas war live updates: Israel and Hamas agree to 4-day cease-fire in Gaza; 50 hostages from Israel to be released",
+        "prob": 0.944169813788684
+      }
+    ],
+    "mean_prob_fit_window": 0.12345859834761376,
+    "post_hoc_label": null
+  },
+  "2": {
+    "top_words": [
+      "says",
+      "tariff",
+      "stocks",
+      "market",
+      "stock",
+      "cramer",
+      "tariffs",
+      "trump",
+      "jim",
+      "buy"
+    ],
+    "representative_headlines": [
+      {
+        "date": "2025-08-08",
+        "title": "5 things to know before the Thursday open: Chip tariffs | Cook's White House visit | Wall Street's fashionista",
+        "prob": 0.9355503179991249
+      },
+      {
+        "date": "2024-11-25",
+        "title": "Buy these cheap stocks with high cash levels as new Trump tariffs loom, UBS says",
+        "prob": 0.9352846115505914
+      },
+      {
+        "date": "2025-07-23",
+        "title": "Wall Street is upbeat on tech megacaps, but big questions loom on AI spending, China, Trump tariffs",
+        "prob": 0.9302356352401522
+      }
+    ],
+    "mean_prob_fit_window": 0.12503158808568046,
+    "post_hoc_label": null
+  },
+  "3": {
+    "top_words": [
+      "fed",
+      "rate",
+      "inflation",
+      "says",
+      "rates",
+      "bank",
+      "hike",
+      "cut",
+      "powell",
+      "hikes"
+    ],
+    "representative_headlines": [
+      {
+        "date": "2023-07-28",
+        "title": "European Central Bank raises rates by a quarter percentage point, says inflation set to remain ‘too high for too long’",
+        "prob": 0.9441299395883597
+      },
+      {
+        "date": "2022-06-03",
+        "title": "Fed Vice Chair Lael Brainard says it's 'very hard to see the case' for the Fed pausing rate hikes",
+        "prob": 0.9358100420633999
+      },
+      {
+        "date": "2024-07-03",
+        "title": "Watch Fed Chair Powell, ECB's Lagarde speak live at central bank policy forum",
+        "prob": 0.9358050834274207
+      }
+    ],
+    "mean_prob_fit_window": 0.18156563187032382,
+    "post_hoc_label": null
+  },
+  "4": {
+    "top_words": [
+      "trump",
+      "tariffs",
+      "tariff",
+      "trade",
+      "china",
+      "says",
+      "war",
+      "asia",
+      "markets",
+      "ceo"
+    ],
+    "representative_headlines": [
+      {
+        "date": "2025-04-08",
+        "title": "Trump tariff fallout: Navarro downplays sell-off, while Musk slams his qualifications; tech and finance chiefs reportedly head to Mar-a-Lago",
+        "prob": 0.9400441327448307
+      },
+      {
+        "date": "2025-01-02",
+        "title": "Trump tariffs pose a greater threat to South Korea’s economy than domestic political chaos, BOK official suggests",
+        "prob": 0.9399681820346268
+      },
+      {
+        "date": "2024-09-12",
+        "title": "Trump tariff threats will trigger import 'rush,' say trade experts, and consumers pay the price",
+        "prob": 0.9358015508729273
+      }
+    ],
+    "mean_prob_fit_window": 0.18248715557999715,
+    "post_hoc_label": null
+  },
+  "5": {
+    "top_words": [
+      "inflation",
+      "treasury",
+      "year",
+      "data",
+      "investors",
+      "fed",
+      "yields",
+      "expected",
+      "report",
+      "yield"
+    ],
+    "representative_headlines": [
+      {
+        "date": "2024-12-12",
+        "title": "Asia markets rise after Wall Street gains on tame inflation data; Aussie jobless rate drops to 8-month low",
+        "prob": 0.9442214455525967
+      },
+      {
+        "date": "2023-01-18",
+        "title": "10-year Treasury yields are little changed as traders await Fed speaker comments, key economic data",
+        "prob": 0.9403598952443395
+      },
+      {
+        "date": "2024-05-14",
+        "title": "Inflation outlook rises, fueled by expected increases for housing costs, New York Fed survey shows",
+        "prob": 0.9402774732272904
+      }
+    ],
+    "mean_prob_fit_window": 0.21945948661557793,
+    "post_hoc_label": null
+  }
+}

@@ -1,0 +1,9 @@
+flowchart LR
+  H[CNBC headlines<br/>effective_trade_date] --> L[LDA K=6<br/>fit on train window] --> LD[daily mean topic probs]
+  H --> F[FinBERT frozen<br/>masked mean pooling 768-d] --> FD[daily mean -> PCA 16<br/>fit on train window]
+  J[JISDOR history] --> P[price indicators]
+  LD --> X[X = financial + text<br/>early fusion]
+  FD --> X
+  P --> X
+  X --> M[Imputer -> Scaler -> L2 Logistic Regression<br/>C tuned on validation]
+  M --> O[P next-day USD/IDR up]
