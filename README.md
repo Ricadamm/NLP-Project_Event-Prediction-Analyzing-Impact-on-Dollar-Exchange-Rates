@@ -6,10 +6,14 @@ This project investigates whether global geopolitical news can help predict move
 
 - **Task 1 — Data pipeline.** Collect five years of CNBC articles, filter them into six geopolitical categories, and align every headline to a JISDOR trading day using its exact publication timestamp.
 - **Task 2 — NLP features and modeling.** Turn headlines into features (category counts, Loughran-McDonald tone, TF-IDF topics) and test whether they improve **next-day** USD/IDR direction prediction over a price-history-only baseline.
+- **Task 3 — Model refinement.** Compare static (LDA topics) and contextual (frozen FinBERT) headline representations, fused early with the price features, in a full ablation (code and results in [`task3_review/`](task3_review/)).
+- **Task 4 — Hypothesis testing and error analysis.** Test the core hypothesis with paired significance tests, look at where the models fail, and write recommendations (code, figures and outputs in [`task4/`](task4/), see [`task4/README.md`](task4/README.md)).
 
 **Study period:** 1 September 2021 – 1 September 2026.
 
 **Current result:** no evidence that CNBC headline features improve next-day direction prediction over the price-only baseline at this sample size (McNemar p = 0.358 on 178 test days; confirmed by a 48-month walk-forward check). Details in [`reports/task2_results.md`](reports/task2_results.md).
+
+**Final verdict (Task 4):** the hypothesis is not supported. The best news model (FinBERT, 0.573 accuracy, 0.518 macro-F1) is not significantly better than the price-only baseline (0.545, 0.470); every paired CI includes zero and the smallest McNemar p is 0.14 (Holm-adjusted 0.86 or higher). No model beats always predicting "up" on accuracy (0.579). See [`task4/README.md`](task4/README.md).
 
 ---
 
@@ -24,6 +28,8 @@ This project investigates whether global geopolitical news can help predict move
 | EDA and initial experimental results | [`notebook/task2_eda_and_experiments.ipynb`](notebook/task2_eda_and_experiments.ipynb) |
 | Task formulation, feature justification, pipeline design | [`docs/task2_plan.md`](docs/task2_plan.md) (source material for the written report) |
 | Results write-up | [`reports/task2_results.md`](reports/task2_results.md) |
+| Task 3: LDA / FinBERT features, early-fusion ablation | [`task3_review/`](task3_review/) |
+| Task 4: hypothesis testing, error analysis, recommendations | [`task4/`](task4/) (analysis code, figures, outputs, README) |
 
 ---
 
@@ -96,6 +102,14 @@ Task 2 uses the **Loughran-McDonald Master Dictionary (1993–2025)** from the N
 │   ├── pipeline/          # run_task1.py and run_task2.py orchestrators
 │   ├── data_alignment.py  # JISDOR validation helpers used by the strict aligner
 │   └── ...                # legacy/compatibility scripts, see "Legacy code"
+│
+├── task3_review/                               # Task 3: LDA + FinBERT early-fusion ablation (src, notebook, outputs)
+│
+├── task4/
+│   ├── README.md                               # Task 4 summary: context, verdict, error analysis, recommendations
+│   ├── src/                                    # error_analysis.py (correlations, misprediction dates), make_figs.py
+│   ├── fig/                                    # figures used in the Task 4 report and deck
+│   └── analysis.json, corr.csv, monthly.csv, newsq.csv   # analysis outputs
 │
 ├── reports/
 │   ├── task2_results.md / .json                # results write-up and machine-readable results
