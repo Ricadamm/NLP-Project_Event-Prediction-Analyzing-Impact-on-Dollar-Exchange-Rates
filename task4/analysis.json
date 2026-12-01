@@ -1,0 +1,238 @@
+{
+ "test_acc_big_moves": {
+  "B1": 0.6756756756756757,
+  "B2": 0.32432432432432434,
+  "M4": 0.43243243243243246
+ },
+ "test_acc_small_moves": {
+  "B1": 0.5106382978723404,
+  "B2": 0.6028368794326241,
+  "M4": 0.5177304964539007
+ },
+ "n_big": 37,
+ "n_small": 141,
+ "B2_top": [
+  {
+   "date": "2026-06-12",
+   "y": 0,
+   "p_up": 0.564,
+   "next_ret": -1.127,
+   "n": 7,
+   "heads": [
+    "U.S. becomes India\u2019s top gas supplier, as Iran war cuts it off from the Gulf",
+    "ECB hikes interest rates for first time since 2023 as Iran war ramps up energy costs",
+    "Trump might 'love the inflation,' but consumers are feeling the pain, experts say"
+   ]
+  },
+  {
+   "date": "2026-05-13",
+   "y": 1,
+   "p_up": 0.427,
+   "next_ret": 0.972,
+   "n": 13,
+   "heads": [
+    "India\u2019s inflation in April rises for sixth straight month, but undershoots estimates",
+    "Consumer prices rose 3.8% annually in April, the highest since May 2023",
+    "Analysis: Iran war hangs over Trump's China trip \u2014 and his presidency"
+   ]
+  },
+  {
+   "date": "2026-06-05",
+   "y": 1,
+   "p_up": 0.465,
+   "next_ret": 0.732,
+   "n": 4,
+   "heads": [
+    "This natural gas stock has lots of upside even after U.S.-Iran war ends, JPMorgan says",
+    "Oil prices fall 3% on report Trump reluctant to restart Iran war",
+    "CNBC Daily Open: Chips are down \u2014 but not for the Dow"
+   ]
+  },
+  {
+   "date": "2026-08-07",
+   "y": 0,
+   "p_up": 0.643,
+   "next_ret": -0.659,
+   "n": 4,
+   "heads": [
+    "Ukraine\u2019s military hits one of Russia\u2019s biggest oil refineries in long-range drone attack",
+    "Google's AI shake-up, tariff refunds, the interest rate outlook and more in Morning Squawk",
+    "Analysis: Trump treats Fed Chairman Kevin Warsh as an ally. That creates economic risks"
+   ]
+  },
+  {
+   "date": "2026-06-03",
+   "y": 1,
+   "p_up": 0.498,
+   "next_ret": 0.602,
+   "n": 9,
+   "heads": [
+    "Inflation hits 3.2% in the euro zone as Iran war pushes energy costs higher",
+    "Trump, Rubio say talks with Tehran ongoing despite Iranian media claims otherwise",
+    "Jeffries: Democrats aren't focused on Trump impeachment 'at this moment'"
+   ]
+  },
+  {
+   "date": "2026-06-26",
+   "y": 0,
+   "p_up": 0.617,
+   "next_ret": -0.59,
+   "n": 8,
+   "heads": [
+    "10-year Treasury yield is little changed after May inflation data comes in as expected",
+    "Iraq piles pressure on OPEC over quota dispute after UAE exit",
+    "Core inflation rate hit 3.4% in May, highest since October 2023, Fed\u2019s preferred gauge shows"
+   ]
+  }
+ ],
+ "M4_top": [
+  {
+   "date": "2026-06-12",
+   "y": 0,
+   "p_up": 0.644,
+   "next_ret": -1.127,
+   "n": 7,
+   "heads": [
+    "U.S. becomes India\u2019s top gas supplier, as Iran war cuts it off from the Gulf",
+    "ECB hikes interest rates for first time since 2023 as Iran war ramps up energy costs",
+    "Trump might 'love the inflation,' but consumers are feeling the pain, experts say"
+   ]
+  },
+  {
+   "date": "2026-04-22",
+   "y": 1,
+   "p_up": 0.434,
+   "next_ret": 0.751,
+   "n": 18,
+   "heads": [
+    "Treasury yields rise as traders weigh latest on U.S.-Iran war, Warsh hearing",
+    "Brits fled to Dubai for low taxes \u2014 now war is making some rethink the deal",
+    "Kevin Warsh hearing takeaways: Trump Fed chair nominee defends finances, says president never demanded rate cuts"
+   ]
+  },
+  {
+   "date": "2026-06-05",
+   "y": 1,
+   "p_up": 0.349,
+   "next_ret": 0.732,
+   "n": 4,
+   "heads": [
+    "This natural gas stock has lots of upside even after U.S.-Iran war ends, JPMorgan says",
+    "Oil prices fall 3% on report Trump reluctant to restart Iran war",
+    "CNBC Daily Open: Chips are down \u2014 but not for the Dow"
+   ]
+  },
+  {
+   "date": "2026-08-07",
+   "y": 0,
+   "p_up": 0.775,
+   "next_ret": -0.659,
+   "n": 4,
+   "heads": [
+    "Ukraine\u2019s military hits one of Russia\u2019s biggest oil refineries in long-range drone attack",
+    "Google's AI shake-up, tariff refunds, the interest rate outlook and more in Morning Squawk",
+    "Analysis: Trump treats Fed Chairman Kevin Warsh as an ally. That creates economic risks"
+   ]
+  },
+  {
+   "date": "2026-06-26",
+   "y": 0,
+   "p_up": 0.645,
+   "next_ret": -0.59,
+   "n": 8,
+   "heads": [
+    "10-year Treasury yield is little changed after May inflation data comes in as expected",
+    "Iraq piles pressure on OPEC over quota dispute after UAE exit",
+    "Core inflation rate hit 3.4% in May, highest since October 2023, Fed\u2019s preferred gauge shows"
+   ]
+  },
+  {
+   "date": "2026-05-11",
+   "y": 1,
+   "p_up": 0.344,
+   "next_ret": 0.568,
+   "n": 13,
+   "heads": [
+    "10-year Treasury yield declines as lower oil prices dim inflation outlook",
+    "U.S. says it struck two Iran-flagged oil tankers trying to skirt blockade",
+    "The Federal Reserve is quickly running out of reasons to cut interest rates"
+   ]
+  }
+ ],
+ "both_wrong": 56,
+ "both_wrong_big_share": 0.32142857142857145,
+ "share_pred_up": {
+  "B1": 0.5842696629213483,
+  "B2": 0.797752808988764,
+  "M4": 0.5730337078651685
+ },
+ "biggest_moves": [
+  {
+   "date": "2026-06-12",
+   "next_return_pct": -1.127,
+   "y_true": 0,
+   "B2_proba": 0.564,
+   "M4_proba": 0.644,
+   "news_count": 7
+  },
+  {
+   "date": "2026-05-13",
+   "next_return_pct": 0.972,
+   "y_true": 1,
+   "B2_proba": 0.427,
+   "M4_proba": 0.607,
+   "news_count": 13
+  },
+  {
+   "date": "2026-06-09",
+   "next_return_pct": -0.937,
+   "y_true": 0,
+   "B2_proba": 0.484,
+   "M4_proba": 0.409,
+   "news_count": 8
+  },
+  {
+   "date": "2026-04-22",
+   "next_return_pct": 0.751,
+   "y_true": 1,
+   "B2_proba": 0.537,
+   "M4_proba": 0.434,
+   "news_count": 18
+  },
+  {
+   "date": "2026-06-05",
+   "next_return_pct": 0.732,
+   "y_true": 1,
+   "B2_proba": 0.465,
+   "M4_proba": 0.349,
+   "news_count": 4
+  },
+  {
+   "date": "2026-08-07",
+   "next_return_pct": -0.659,
+   "y_true": 0,
+   "B2_proba": 0.643,
+   "M4_proba": 0.775,
+   "news_count": 4
+  },
+  {
+   "date": "2026-06-03",
+   "next_return_pct": 0.602,
+   "y_true": 1,
+   "B2_proba": 0.498,
+   "M4_proba": 0.639,
+   "news_count": 9
+  },
+  {
+   "date": "2026-06-26",
+   "next_return_pct": -0.59,
+   "y_true": 0,
+   "B2_proba": 0.617,
+   "M4_proba": 0.645,
+   "news_count": 8
+  }
+ ],
+ "ci_halfwidth_acc": 0.07308591219789046,
+ "binom_C2_vs_majority_p": 0.8795610771499145,
+ "binom_C2_vs_50_p": 0.06064937703927811
+}
