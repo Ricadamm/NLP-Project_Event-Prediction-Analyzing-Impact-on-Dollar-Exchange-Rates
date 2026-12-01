@@ -252,6 +252,68 @@ All logistic models share one grid (C, L1/L2 penalty, class weight, plus SVD k f
 
 ---
 
+## Task 3: Model Refinement and Multimodal Integration
+
+Task 3 builds on Task 2 by trying two better ways to represent the headlines, and keeps everything else the same (target, calendar, chronological split, classifier and tuning grid), so any change in performance comes from the text representation only. Code, notebook and outputs are in [`task3_review/`](task3_review/).
+
+### Features
+
+- **Static (LDA topics).** `CountVectorizer` + Latent Dirichlet Allocation with K = 6, fit on training headlines only. Every headline gets six topic shares that can be named (Russia-Ukraine war and sanctions, market-close reports, stock commentary and tariff trades, central-bank rate policy, Trump tariffs and trade war, Treasury yields and macro data). LDA ignores word order and cannot represent events missing from its fit window.
+- **Contextual (FinBERT).** Frozen `ProsusAI/finbert`, mean-pooled over the last hidden layer into a 768-d vector per headline (19.7 tokens on average, none truncated). Headlines are averaged per effective trade date and reduced with PCA to 16 components, fit on the fit window only (62.6% of variance). We did not fine-tune because 825 labelled days are too few for 110M parameters.
+- A 3-day trailing mean of the text features was tried as a window setting and won on validation for every variant.
+
+### Architecture (early fusion)
+
+Text features are concatenated with the 13 price features (21, 31 or 37 dimensions) and go into the same regularised logistic regression as Task 2. A late-fusion network would add thousands of parameters that about 1,000 labelled days cannot train. 13 leakage assertions and 23 unit tests guard the pipeline, and reruns are identical (seed 42).
+
+### Ablation (test set, 178 days)
+
+| ID | Features | Test acc | Macro-F1 | MCC |
+|---|---|---|---|---|
+| A | Time-series only (Task 2 B2) | 0.545 | 0.470 | -0.005 |
+| B | + counts, LM tone, TF-IDF/SVD (Task 2 M4) | 0.500 | 0.488 | -0.024 |
+| C1 | + LDA topics | 0.522 | 0.493 | -0.007 |
+| C2 | + FinBERT PCA(16) | 0.573 | 0.518 | 0.077 |
+| C3 | + LDA + FinBERT | 0.545 | 0.484 | 0.008 |
+
+FinBERT (C2) is the best representation, but none of the paired differences is significant (smallest McNemar p = 0.14, Holm-adjusted p of 0.86 or higher). Exploratory findings: topics drift strongly over time (tariffs go from about 10% to 40% of topic mass), and FinBERT embeddings of large-move days and calm days overlap almost completely.
+
+---
+
+## Task 4: Hypothesis Testing, Error Analysis and Final Report
+
+Task 4 puts Tasks 1 to 3 together and answers the core hypothesis. The analysis code, figures and outputs are in [`task4/`](task4/); the full write-up of the context, verdict, error analysis and recommendations is in [`task4/README.md`](task4/README.md).
+
+### Hypothesis
+
+H1: geopolitical news (CNBC headlines) has information about the next-day direction of USD/IDR beyond what recent prices already give. H0: a model with news features is no better than the same model without them. The decision rule from Task 2 is that a news model must beat the price-only baseline on both accuracy and macro-F1 with a significant McNemar test (5%), and Task 3 also uses Holm correction over its six comparisons.
+
+### Verdict: not supported
+
+- The best news model (C2, FinBERT) is +2.8 pp accuracy over the price-only baseline, but the paired 95% CI is [-2.8, +9.0] pp and McNemar p = 0.50. No model meets the decision rule.
+- No model beats always predicting "up" on accuracy (0.579), and persistence has a higher macro-F1 (0.533) than every news model.
+- A walk-forward check over 48 months also favours the price-only model (0.558 vs 0.534 monthly accuracy).
+- A correlation screen over all 1,181 days (`task4/corr.csv`) finds no significant news feature against next-day direction or move size; only 20-day volatility vs move size is significant (rho = 0.19).
+- With 178 test days accuracy has about +/-7 pp of noise, so small real effects cannot be seen. This result does not prove news has zero effect.
+
+### Error analysis
+
+- Large moves are the weak spot: on the 37 large-move days (above 0.336%) the price-only model is right 32% of the time and the basic NLP model 43%.
+- June 2026, the most volatile month, is the worst: 30% and 40% accuracy.
+- Biggest misses (`task4/analysis.json`): 2026-06-12 (-1.13%), 2026-05-13, 2026-04-22, 2026-06-05 and 2026-08-07. Mostly war or energy headlines that the models read as dollar-bullish while the rupiah moved the other way.
+- Reasons: the same headline theme leads to different outcomes, a daily label is too rough, topics drift over time, CNBC has little Indonesia coverage, and there is little data.
+
+### Recommendations
+
+1. Predict volatility or large-move days instead of direction.
+2. Use Indonesian and emerging-market sources and full article text.
+3. Add yields, DXY, oil and the BI rate as controls.
+4. Use intraday or event-study timing and longer horizons.
+5. Fine-tune or improve the text model only with more data.
+6. Evaluate with walk-forward over many months and a fresh test period.
+
+---
+
 ## Setup
 
 Tested with Python 3.9.
