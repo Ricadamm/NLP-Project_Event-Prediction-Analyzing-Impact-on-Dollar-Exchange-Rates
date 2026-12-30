@@ -1,6 +1,6 @@
 # Can Geopolitical News Predict USD/IDR?
 
-**NLP research project · Team Kopi MVR · September 2021–September 2026**
+**NLP research project · Team Kopi MVR · September 2021–September 2026 Data**
 
 A reproducible study of whether global geopolitical headlines improve next-trading-day USD/IDR direction forecasts beyond recent exchange-rate history. We compare conventional NLP, topic modeling and financial transformer embeddings using a shared chronological evaluation protocol.
 
