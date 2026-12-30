@@ -1,16 +1,13 @@
-import fitz, pandas as pd, numpy as np, matplotlib; matplotlib.use('Agg')
+import pandas as pd, numpy as np, matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
-R='C:/Users/MSI/nlp-task3/task4/'; F=R+'fig/'
+from pathlib import Path
+R = Path(__file__).resolve().parents[1].as_posix() + '/'
+F = R + 'fig/'
+Path(F).mkdir(parents=True, exist_ok=True)
 NAVY='#1B2A41'; TEAL='#0F8B8D'; AMB='#E09F3E'; RED='#B23A48'; GR='#8A94A6'; LG='#E8ECF1'
 plt.rcParams.update({'font.family':'DejaVu Sans','axes.spines.top':False,'axes.spines.right':False,'font.size':10})
-# --- extract Task 3 figs (Fig 2 LDA prevalence, Fig 3 FinBERT PCA) from the submitted PDF
-d=fitz.open(r'C:/Users/MSI/Downloads/NLP___Final_Project_Task_3.pdf')
-for pn,name in ((2,'lda'),(3,'pca')):
-    for im in d[pn].get_images(full=True):
-        pix=fitz.Pixmap(d,im[0])
-        if pix.n>4: pix=fitz.Pixmap(fitz.csRGB,pix)
-        if pix.width>600: pix.save(F+'t3_'+name+'.png'); print(name,pix.width,pix.height)
+# Task 3 figures are already available in fig/ from the submission.
 # --- ablation (numbers from Task 3 report, Table 1; persistence from Task 2 Table 3)
 M=['Majority\n(always up)','Persistence\n(B1)','A\nPrice only','B\n+ basic NLP','C1\n+ LDA','C2\n+ FinBERT','C3\n+ both']
 acc=[.579,.545,.545,.500,.522,.573,.545]; lo=[.511,.489,.472,.433,.466,.511,.478]; hi=[.652,.618,.624,.568,.584,.640,.624]
@@ -69,3 +66,4 @@ ax.annotate('',xy=(7.6,2.45),xytext=(7.6,3.1),arrowprops=dict(arrowstyle='->',co
 ax.text(7.7,2.65,'X_time',fontsize=8,color='#444')
 ax.text(.05,.5,'Identical for every model: target (next-day direction), chronological 70/15/15 split with 1-day purge, classifier, 16-config tuning grid, test dates.\nEverything learned (vectoriser, LDA, PCA, scaler, classifier) is fit on the fit-window only.',fontsize=8,color='#333')
 plt.savefig(F+'architecture.png',dpi=200,bbox_inches='tight'); plt.close()
+

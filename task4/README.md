@@ -14,7 +14,7 @@ Project: predict whether the Bank Indonesia JISDOR USD/IDR rate goes up on the n
 
 Hypothesis: geopolitical news (CNBC headlines) helps predict the next-day direction of USD/IDR (JISDOR) beyond what past prices already tell us.
 
-Verdict: not supported (disproven in the way we could test it).
+Verdict: the hypothesis was not supported under the tested experimental design.
 
 | Model | Test acc | Macro-F1 | MCC |
 |---|---|---|---|
@@ -52,4 +52,12 @@ Verdict: not supported (disproven in the way we could test it).
 - `src/make_figs.py` makes the figures in `fig/`.
 - `analysis.json`, `corr.csv`, `monthly.csv`, `newsq.csv` are the outputs of the analysis script.
 
-The scripts use absolute paths from the author's machine, so change the `R` variable at the top of each file before rerunning.
+Run from the repository root with the dependencies installed:
+
+```bash
+python task4/src/error_analysis.py
+python task4/src/make_figs.py
+```
+
+The two Task 3 figures in `fig/` are preserved from the submitted analysis. The corresponding experiment figures are also available in `task3_review/outputs/figures/`.
+

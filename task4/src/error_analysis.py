@@ -2,7 +2,8 @@
 Reads only files already in the repo (splits, aligned headlines, Task 2 predictions)."""
 import pandas as pd, numpy as np, json
 from scipy import stats
-R='C:/Users/MSI/nlp-task3/'
+from pathlib import Path
+R = Path(__file__).resolve().parents[2].as_posix() + '/'
 O=R+'task4/'
 tr,va,te=[pd.read_csv(R+f'data/splits/{s}.csv') for s in ('train','validation','test')]
 al=pd.concat([tr.assign(split='train'),va.assign(split='val'),te.assign(split='test')])
@@ -56,3 +57,4 @@ out['binom_C2_vs_majority_p']=float(binomtest(round(0.573*178),178,0.579).pvalue
 out['binom_C2_vs_50_p']=float(binomtest(round(0.573*178),178,0.5).pvalue)
 json.dump(out,open(O+'analysis.json','w'),indent=1,default=str)
 print(json.dumps(out,indent=1,default=str)[:6000])
+
