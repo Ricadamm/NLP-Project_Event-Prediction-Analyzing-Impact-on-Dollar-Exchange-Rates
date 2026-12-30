@@ -1,0 +1,17 @@
+%% Task 3 early-fusion architecture (render with any Mermaid viewer, e.g. GitHub or mermaid.live)
+flowchart LR
+    subgraph TEXT["Text branch: CNBC headlines (Task 1 effective_trade_date)"]
+        H["10,997 headlines<br/>normalized_title"] --> LDA["CountVectorizer + LDA (K=6)<br/>fit on fit-window headlines"]
+        H --> FB["FinBERT (ProsusAI/finbert, frozen)<br/>masked mean pooling, 768-d"]
+        LDA --> AGG1["Daily mean topic shares<br/>no-news day: uniform 1/K"]
+        FB --> AGG2["Daily mean embedding<br/>PCA(16) fit on fit window<br/>no-news day: 0"]
+        AGG1 --> TW["Optional 3-trading-day<br/>trailing mean (chosen on validation)"]
+        AGG2 --> TW
+    end
+    subgraph FIN["Financial branch: JISDOR"]
+        J["JISDOR master calendar<br/>1,202 trading days"] --> PF["13 Task 2 price features<br/>lags, momentum, volatility, MA distance, weekday"]
+    end
+    TW --> FUSE["Early fusion<br/>X = [X_financial, X_text, log_news_count, has_news]"]
+    PF --> FUSE
+    FUSE --> PIPE["Median imputer → StandardScaler → Logistic regression<br/>(Task 2 grid: C × L1/L2 × class weight)"]
+    PIPE --> Y["P(next-day JISDOR return > 0)"]
